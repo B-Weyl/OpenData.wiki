@@ -22,3 +22,4 @@ We can now use our response object to analyze the data. Delaware is a small stat
     print(ncc, kent, sussex)
 
 We can plot that data to show the following:
+![chart1](http://imgur.com/5qki6p6)
